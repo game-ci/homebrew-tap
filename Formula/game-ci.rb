@@ -1,28 +1,28 @@
 class GameCi < Formula
   desc "CLI for building and testing games in CI (Unity, Godot, Unreal, Bevy)"
   homepage "https://game.ci"
-  version "0.1.78"
+  version "0.1.79"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/game-ci/cli/releases/download/v0.1.78/game-ci-macos-arm64.tar.gz"
-      sha256 "552c7d8a25f570c350bc899cfb81b8cc20cf1e02e3cca76fbbb7380c0863f137"
+      url "https://github.com/game-ci/cli/releases/download/v0.1.79/game-ci-macos-arm64.tar.gz"
+      sha256 "b284b36b22df3e435706b666a4cbda5184a40b2d0696e5440bbb0cc11cc252a8"
     end
     on_intel do
-      url "https://github.com/game-ci/cli/releases/download/v0.1.78/game-ci-macos-x64.tar.gz"
-      sha256 "86c9c2494b3b6040ba8aa8cff8863cfc268504f1673fdb3bd5e5e52670f81e6b"
+      url "https://github.com/game-ci/cli/releases/download/v0.1.79/game-ci-macos-x64.tar.gz"
+      sha256 "6f3faf717051b04d83cbc425435c6a84dea7c1d31d78561e969824b83cc7f711"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/game-ci/cli/releases/download/v0.1.78/game-ci-linux-arm64.tar.gz"
-      sha256 "24e4b6ecd51c75d7d465525c55c2089c388f14c4e5bfe0d495a3261e3e64529d"
+      url "https://github.com/game-ci/cli/releases/download/v0.1.79/game-ci-linux-arm64.tar.gz"
+      sha256 "f73b6502a6778293071a131946ce5b6ed0ae11d9292c6c379c77a4b7e427427f"
     end
     on_intel do
-      url "https://github.com/game-ci/cli/releases/download/v0.1.78/game-ci-linux-x64.tar.gz"
-      sha256 "2c26bd5aad177acd1d54fb09eb5b667764f204dba2d7d9af8f4c0b37dc7fc13a"
+      url "https://github.com/game-ci/cli/releases/download/v0.1.79/game-ci-linux-x64.tar.gz"
+      sha256 "cf6791f36edab44d363ab75f2bce0680ba859af43c82d1a3fcd1b3652c68b147"
     end
   end
 
